@@ -1,0 +1,87 @@
+private theorem closedInitial (c : Nat → Bool) (hr : NoRedTriples c) (hb : NoBlueRuns c)
+    (hc : Compatible initial c) : False := closedLeaf c hr hb hc
+
+theorem solve (r : Fin 217 → Bool) (h108 : r 108 = true) (hp : r (Fin.ofNat 217 PP) = true)
+    (hgap : ∀ i : Fin 217, 108 < i.val → i.val < PP → r i = false)
+    (hred : ∀ a d : Fin 217, 0 < d.val → a.val + 2 * d.val < 217 →
+      ¬ ∀ t : Fin 3, r (Fin.ofNat 217 (a.val + t.val * d.val)) = true)
+    (hblue : ∀ a d : Fin 217, 0 < d.val → a.val + 14 * d.val < 217 →
+      ¬ ∀ t : Fin 15, r (Fin.ofNat 217 (a.val + t.val * d.val)) = false) :
+    ∃ d : Fin 16, 0 < d.val ∧ ∀ t : Fin 14,
+      r (Fin.ofNat 217 (217 - (14 - t.val) * d.val)) = false := by
+  by_contra hno
+  let c : Nat → Bool := fun i => if h : i < 217 then r ⟨i, h⟩ else false
+  have cval : ∀ i, i < 217 → c i = r (Fin.ofNat 217 i) := by
+    intro i h
+    simp only [c, h, dite_true]
+    congr 1
+    ext
+    simp [Nat.mod_eq_of_lt h]
+  have c217 : c 217 = false := by simp [c]
+  have red : NoRedTriples c := by
+    intro a d hd hb hm
+    simp only [board] at hb
+    obtain ⟨h1, h2, h3⟩ := hm
+    have ha2 : a + 2 * d < 217 := by
+      by_contra hge
+      have he : a + 2 * d = 217 := by omega
+      rw [he, c217] at h3
+      exact Bool.false_ne_true h3
+    apply hred ⟨a, by omega⟩ ⟨d, by omega⟩ hd ha2
+    intro t
+    have ht : t.val = 0 ∨ t.val = 1 ∨ t.val = 2 := by omega
+    rcases ht with ht | ht | ht <;> simp only [ht]
+    · rw [← cval _ (by omega)]; simpa using h1
+    · rw [← cval _ (by omega)]; simpa using h2
+    · rw [← cval _ (by omega)]; simpa using h3
+  have blue : NoBlueRuns c := by
+    intro a d hd hb
+    simp only [board] at hb
+    by_cases hlt : a + 14 * d < 217
+    · have hx := hblue ⟨a, by omega⟩ ⟨d, by omega⟩ hd hlt
+      push Not at hx
+      obtain ⟨t, ht⟩ := hx
+      refine ⟨t, ?_⟩
+      have hle : t.val * d ≤ 14 * d := Nat.mul_le_mul_right _ (by omega)
+      rw [cval _ (by omega)]
+      simpa using ht
+    · have he : a + 14 * d = 217 := by omega
+      have hd16 : d < 16 := by omega
+      have hx : ¬ ∀ t : Fin 14, r (Fin.ofNat 217 (217 - (14 - t.val) * d)) = false := by
+        intro hall
+        exact hno ⟨⟨d, hd16⟩, hd, hall⟩
+      push Not at hx
+      obtain ⟨t, ht⟩ := hx
+      have htl := t.isLt
+      refine ⟨⟨t.val, by omega⟩, ?_⟩
+      have h1 : t.val * d ≤ 14 * d := Nat.mul_le_mul_right _ (by omega)
+      have h2 : (14 - t.val) * d = 14 * d - t.val * d := Nat.sub_mul _ _ _
+      have hpos : 0 < (14 - t.val) * d := Nat.mul_pos (by omega) hd
+      have heq : a + t.val * d = 217 - (14 - t.val) * d := by omega
+      show c (a + t.val * d) = true
+      rw [heq, cval _ (by omega)]
+      simpa using ht
+  have blank : Compatible ⟨blankMask, 0,0,0,0,0⟩ c := by
+    constructor
+    · intro q hq
+      have hq217 : q < 217 := by
+        by_contra hge
+        have hq17 : q = 217 := by have := hq.1; simp only [board] at this; omega
+        subst hq17
+        exact Bool.false_ne_true (c217.symm.trans hq.2)
+      have out : q ≤ 108 ∨ PP ≤ q := by
+        by_contra! inside
+        have := hgap ⟨q, hq217⟩ inside.1 inside.2
+        have h2 := hq.2
+        simp only [c, hq217, dite_true] at h2
+        rw [this] at h2
+        exact Bool.false_ne_true h2
+      have checked : ∀ t : Fin board, t.val ≤ 108 ∨ PP ≤ t.val →
+          blankMask.testBit (stride*t.val) = true := by decide +kernel
+      exact checked ⟨q, hq.1⟩ out
+    all_goals simp
+  have h108c : HasRed c 108 := ⟨by decide, by rw [cval _ (by decide)]; simpa using h108⟩
+  have hpc : HasRed c PP := ⟨by decide, by rw [cval _ (by decide)]; exact hp⟩
+  have h217 : ¬ HasRed c 217 := fun h => Bool.false_ne_true (c217.symm.trans h.2)
+  exact closedInitial c red blue
+    (erase_compatible (choose_compatible (choose_compatible blank red h108c) red hpc) h217)
