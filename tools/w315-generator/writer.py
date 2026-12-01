@@ -31,7 +31,7 @@ def blank(p):
         if not (109<=t<p): v|=1<<(STRIDE*t)
     return v
 def engine(ns):
-    L=open(os.environ.get("SIB","../proofs/Green14.W_3_15.R1.H2.R1.H1.R1.H2.lean")).read().split("\n")
+    L=open(os.environ.get("SIB","../../proofs/Green14.W_3_15.R1.H2.R1.H1.R1.H2.lean")).read().split("\n")
     body=L[4:102]+L[106:427]   # lines 5..102 and 107..427 (1-indexed)
     txt="\n".join(body)
     txt=txt.replace("withSlice bytes len (fromBoard may red) 64 0","withSlice bytes len (fromBoard may red) FUEL 0")
