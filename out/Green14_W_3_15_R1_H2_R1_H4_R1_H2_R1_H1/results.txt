@@ -1,0 +1,112 @@
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H1.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H3.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H4.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H1.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H1.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H2.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H3.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H1.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H1.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H2.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H2.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H2.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H2.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H3.R1.H3.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+reduction Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H4.R1.H4.R1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H2.R1.H2 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 1042s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 1058s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H3.R1.H3.R1.H4.R1.H3.R1.H2 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 1078s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H3 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 1087s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H3.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 445s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H2.R1.H2.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 485s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H2 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 476s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H4.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 463s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H4.R1.H3.R1.H2 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 530s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H3.R1.H3 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 529s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H2.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 533s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H2.R1.H4.R1.H4.R1.H4.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 543s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 509s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H3.R1.H3.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 529s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H1.R1.H3.R1.H2 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 552s
+proof Green14.W_3_15.R1.H2.R1.H4.R1.H2.R1.H1.R1.H4.R1.H4.R1.H4.R1.H3.R1.H3.R1.H1 accepted kernel_accepted;_axioms_within_propext,_Classical.choice,_Qu 567s
